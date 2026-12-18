@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/ahsoka-anim.gif" width="560" alt="Ahsoka Tano wielding twin blue lightsabers">
+  <img src="assets/132126b549f405974b3cb793976d959d.gif" width="560" alt="Ahsoka Tano wielding twin blue lightsabers">
 </p>
 
 <p align="center">
