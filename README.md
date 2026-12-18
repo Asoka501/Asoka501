@@ -1,17 +1,18 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v4.svg"><img src="assets/hero-light-v4.svg" width="100%" alt="Asoka501 — Web Director x Frontend, Tokyo. Building playful machines: web experiences, data tools, 3D piano played by robot hands."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v5.svg"><img src="assets/hero-light-v5.svg" width="100%" alt="Asoka501 — Web Director x Frontend, Tokyo. Building playful machines: web experiences, data tools, 3D piano played by robot hands."></picture>
 
 <p align="center">
-web director in tokyo · ux design roots, frontend hands<br>
-building playful machines — data tools, 3d piano, small web toys<br>
-star wars is my north star · scuba diver · festival-rock &amp; idol music<br>
-shareholder-perk hunter · point-economy optimizer<br>
-may the force be with your UX
+&#127891; university: information media major — data science fundamentals<br>
+&#9999;&#65039; ux design · frontend development<br>
+&#129517; web director
+</p>
+
+<p align="center">
+  <img src="assets/ahsoka.gif" width="560" alt="Ahsoka Tano wielding twin blue lightsabers">
 </p>
 
 <p align="center">
   <a href="https://github.com/Asoka501/Git_classic"><kbd>&#127929; sonata mechanica</kbd></a>&nbsp;
-  <a href="https://github.com/Asoka501?tab=repositories"><kbd>&#128230; repositories</kbd></a>&nbsp;
-  <a href="https://x.com/space_tea_time"><kbd>&#120143; @space_tea_time</kbd></a>
+  <a href="https://github.com/Asoka501?tab=repositories"><kbd>&#128230; repositories</kbd></a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark-v4.svg"><img src="assets/divider-light-v4.svg" width="100%" alt=""></picture>
